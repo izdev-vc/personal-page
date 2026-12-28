@@ -186,6 +186,19 @@
   .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
   @media (max-width:800px){.split{grid-template-columns:1fr;gap:20px;}}
 
+  /* Who I am - three beliefs */
+  #who h2,.beliefs h3{text-wrap:balance;}
+  .section-head .who-scope{margin:0;text-align:left;hyphens:manual;font-size:1.06rem;}
+  .beliefs{border-top:1px solid var(--line);}
+  .beliefs>div{
+    display:grid;grid-template-columns:1fr 1fr;gap:8px 56px;align-items:baseline;
+    padding:26px 0;border-bottom:1px solid var(--line);
+  }
+  .beliefs h3{margin:0;font-size:1.3rem;line-height:1.3;}
+  .beliefs h3 span{white-space:nowrap;}
+  .beliefs p{margin:0;font-size:1.06rem;}
+  @media (max-width:800px){.beliefs>div{grid-template-columns:1fr;padding:22px 0;}}
+
   /* Cards - What is your case */
   .card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
   @media (max-width:560px){.card-grid{grid-template-columns:1fr;}}
@@ -476,15 +489,23 @@
   <!-- WHO I AM -->
   <section id="who">
     <div class="wrap">
-      <div class="split">
+      <div class="section-head">
+        <div class="kicker">Who I am</div>
+        <h2>A freelance business analyst who starts with the problem, not the solution.</h2>
+        <p class="who-scope">I support digital projects from pre-sales and discovery, through project setup, to delivery.</p>
+      </div>
+      <div class="beliefs">
         <div>
-          <div class="kicker">Who I am</div>
-          <h2>A Business Analyst working as a freelance consultant, helping organizations deliver projects with clarity, structure, and a strong focus on business outcomes.</h2>
+          <h3>The problem is human.</h3>
+          <p>It belongs to people, so I start by sitting down with them and talking, not by prompting a tool.</p>
         </div>
         <div>
-          <p>I support digital projects end to end, starting from the earliest pre-sales and sales phases, through discovery, and into full project setup and delivery. I increasingly leverage AI agents to speed up requirements elicitation, workshop synthesis, and documentation — freeing up time for what matters most: stakeholder alignment and critical thinking. My role is to help organizations clarify business goals, shape viable scopes, and translate complex needs into clear, actionable requirements.</p>
-          <p>During discovery phase, I lead workshops, define MVPs, and align stakeholders around a shared product vision and delivery approach.</p>
-          <p>Throughout the entire SDLC, I work closely with business and technical teams to ensure continuity, quality, and predictable outcomes from concept to production.</p>
+          <h3>The path to the answer is <span>AI-assisted.</span></h3>
+          <p>AI helps me organise notes, draft and look for gaps. It doesn't decide what is worth solving.</p>
+        </div>
+        <div>
+          <h3>I lead the way.</h3>
+          <p>I ask the questions, set the direction with you and stay responsible for the result, because people will have to use it.</p>
         </div>
       </div>
     </div>
