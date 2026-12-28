@@ -192,15 +192,22 @@
   #who h2{max-width:none;}
   @media (min-width:960px){#who h2{font-size:min(1.32rem,calc((100vw - 75px)*.0219));white-space:nowrap;}}
   .section-head .who-scope{margin:0;text-align:left;hyphens:manual;font-size:1.06rem;}
-  .beliefs{border-top:1px solid var(--line);}
-  .beliefs>div{
-    display:grid;grid-template-columns:1fr 1fr;gap:8px 56px;align-items:baseline;
-    padding:26px 0;border-bottom:1px solid var(--line);
-  }
-  .beliefs h3{margin:0;font-size:1.12rem;line-height:1.3;}
+  /* The line starts tangled, straightens out and ends in an arrow */
+  .path-line{width:100%;height:auto;margin-bottom:26px;overflow:visible;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;}
+  .path-line .problem{stroke:var(--accent-2);}
+  .path-line .ai{stroke:var(--text-soft);stroke-dasharray:2 9;}
+  .path-line .lead{stroke:var(--accent);}
+  .beliefs{display:grid;grid-template-columns:1fr 1.25fr 1fr;grid-template-rows:auto auto;gap:0 40px;}
+  .beliefs>div{display:grid;grid-row:span 2;grid-template-rows:subgrid;}
+  .beliefs h3{margin:0 0 10px;font-size:1.1rem;line-height:1.3;}
   .beliefs h3 span{white-space:nowrap;}
-  .beliefs p{margin:0;font-size:1.06rem;}
-  @media (max-width:800px){.beliefs>div{grid-template-columns:1fr;padding:22px 0;}}
+  .beliefs p{margin:0;font-size:1.02rem;}
+  @media (max-width:800px){
+    .path-line{stroke-width:6;}
+    .path-line .ai{stroke-dasharray:3 15;}
+    .beliefs{grid-template-columns:1fr;grid-template-rows:none;gap:26px;}
+    .beliefs>div{display:block;grid-row:auto;}
+  }
 
   /* Cards - What is your case */
   .card-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;}
@@ -497,6 +504,11 @@
         <h2>A freelance business analyst and product owner who starts with the problem, not the solution.</h2>
         <p class="who-scope">I support digital projects from pre-sales and discovery, through project setup, to delivery, helping organizations run projects with clarity, structure, and a strong focus on business outcomes.</p>
       </div>
+      <svg class="path-line" viewBox="0 0 1024 124" aria-hidden="true">
+        <path class="problem" d="M2 62C44 62 38 14 92 14S168 106 112 108 44 44 128 34 236 96 186 110 116 58 198 28 296 84 244 94 206 62 268 62H314"/>
+        <path class="ai" d="M332 62C384 62 398 36 448 36S528 86 580 86 648 62 716 62"/>
+        <path class="lead" d="M735 62H1020M1002 46L1020 62L1002 78"/>
+      </svg>
       <div class="beliefs">
         <div>
           <h3>The problem is human.</h3>
