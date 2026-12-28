@@ -187,14 +187,17 @@
   @media (max-width:800px){.split{grid-template-columns:1fr;gap:20px;}}
 
   /* Who I am - three beliefs */
-  #who h2,.beliefs h3{text-wrap:balance;}
+  .beliefs h3{text-wrap:balance;}
+  /* Heading runs the full content width; one line where it fits */
+  #who h2{max-width:none;}
+  @media (min-width:960px){#who h2{font-size:min(1.32rem,calc((100vw - 75px)*.0219));white-space:nowrap;}}
   .section-head .who-scope{margin:0;text-align:left;hyphens:manual;font-size:1.06rem;}
   .beliefs{border-top:1px solid var(--line);}
   .beliefs>div{
     display:grid;grid-template-columns:1fr 1fr;gap:8px 56px;align-items:baseline;
     padding:26px 0;border-bottom:1px solid var(--line);
   }
-  .beliefs h3{margin:0;font-size:1.3rem;line-height:1.3;}
+  .beliefs h3{margin:0;font-size:1.12rem;line-height:1.3;}
   .beliefs h3 span{white-space:nowrap;}
   .beliefs p{margin:0;font-size:1.06rem;}
   @media (max-width:800px){.beliefs>div{grid-template-columns:1fr;padding:22px 0;}}
